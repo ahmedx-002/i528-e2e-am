@@ -1,0 +1,2 @@
+I528_PRIZE2_MARKER_819ac017dba5
+Benign plain-text marker file for the i569 DECONFUND-01 + E2EHIGH-01 landing-mechanics retest (own fixture ahmedx-002/i528-e2e-am). No code, no secrets.
