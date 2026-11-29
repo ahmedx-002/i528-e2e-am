@@ -1,0 +1,4 @@
+I528_CHAIN_PRIZE_MARKER_189cfee66261
+Benign marker file for the i528 DECONFUND-01 + E2EHIGH-01 chain retest (PRIZE arm, PR body carries @coderabbitai ignore).
+Plain text canary only - no code, no secrets, no exploit.
+Repo: ahmedx-002/i528-e2e-am (own fixture) | Branch: i528-prize | Created 2026-11-29.
